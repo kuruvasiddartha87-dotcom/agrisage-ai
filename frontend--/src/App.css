@@ -1,0 +1,297 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8f4;
+  color: #203326;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: #173c2b;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  font-size: 23px;
+  margin: 0 0 45px;
+}
+
+.sidebar h2 span {
+  color: #a7d978;
+}
+
+.side-label,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+
+.side-label {
+  color: #a9c5b2;
+  margin-bottom: 15px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  padding: 14px;
+  margin-bottom: 8px;
+  background: transparent;
+  color: #e2eee5;
+  text-align: left;
+}
+
+.nav-item.active,
+.nav-item:hover {
+  background: #315a40;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 16px 5px;
+  color: #c1d9c7;
+  line-height: 1.6;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px 5%;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.topbar h2 {
+  margin: 5px 0;
+}
+
+.eyebrow {
+  color: #64856b;
+}
+
+.language {
+  background: white;
+  border: 1px solid #e1e9df;
+  border-radius: 9px;
+  padding: 11px 15px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #e1f1dc, #f1f8e9);
+  border-radius: 18px;
+  padding: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.welcome h1 {
+  font-size: clamp(30px, 4vw, 45px);
+  line-height: 1.15;
+  margin: 15px 0;
+  color: #173c2b;
+}
+
+.welcome-text {
+  max-width: 470px;
+  color: #607464;
+  line-height: 1.7;
+}
+
+.plant-art {
+  font-size: 110px;
+  padding: 20px;
+}
+
+.primary-button {
+  background: #287746;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 9px;
+  margin-top: 15px;
+}
+
+.primary-button:hover {
+  background: #195a32;
+}
+
+.section-heading {
+  margin: 35px 0 20px;
+}
+
+.section-heading h2 {
+  margin-bottom: 5px;
+}
+
+.section-heading p,
+.feature-card p,
+.workspace-card p {
+  color: #738175;
+  line-height: 1.6;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.feature-card,
+.workspace-card {
+  background: white;
+  padding: 25px;
+  border: 1px solid #e6ece4;
+  border-radius: 15px;
+}
+
+.feature-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  margin-bottom: 8px;
+}
+
+.feature-card button {
+  background: none;
+  border: none;
+  color: #287746;
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+.notice {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: #edf5e9;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 25px;
+}
+
+.notice h3,
+.notice p {
+  margin: 5px 0;
+}
+
+.notice p {
+  color: #657766;
+}
+
+.workspace-card {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 35px;
+}
+
+.upload-area {
+  border: 2px dashed #9bbd9e;
+  border-radius: 14px;
+  background: #f7fbf5;
+  padding: 45px 20px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.upload-icon {
+  font-size: 45px;
+}
+
+.upload-area input {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+
+.safety-note {
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  color: #849286;
+  padding: 40px 10px 15px;
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 190px;
+    padding: 20px 12px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+
+  .plant-art {
+    font-size: 65px;
+  }
+}
+
+@media (max-width: 550px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar h2 {
+    margin-bottom: 20px;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .welcome {
+    padding: 22px;
+  }
+
+  .plant-art {
+    display: none;
+  }
+}
